@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Download Dashboard Ledger — App for Windows, Android and iPhone</title>
+<meta name="description" content="Install Dashboard Ledger on your Windows PC, Android phone or iPhone. Your private profit ledger, synced on every device." />
+<meta name="robots" content="index,follow" />
+<meta name="theme-color" content="#5B5BF5" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="canonical" href="https://dashboardledger.web.app/install.html" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<style>
+:root{--bg:#f4f5f8;--card:#fff;--text:#141633;--muted:#5d627c;--line:#e3e5ee;--brand:#5b5bf5}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1020;--card:#171a30;--text:#eceefb;--muted:#a3a8c4;--line:#2a2e4a;--brand:#8b8bff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 56px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 20px}
+.brand{display:flex;align-items:center;gap:10px;color:inherit;text-decoration:none;font-weight:800;font-size:18px}
+.brand img{width:40px;height:40px}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:12px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;letter-spacing:-.6px;margin:10px 0 12px}
+h2{font-size:22px;margin:0 0 10px}
+p{color:var(--muted);margin:0 0 12px}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px;margin-top:16px}
+ul{margin:0;padding-left:20px;color:var(--muted)}li{margin:6px 0}li b{color:var(--text)}
+details{border-top:1px solid var(--line);padding:12px 0}details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:700}details p{margin:8px 0 0}
+footer{margin-top:28px;text-align:center;color:var(--muted);font-size:14px}footer a{color:var(--brand)}
+</style>
+<style>
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
+.dev{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 18px;display:flex;flex-direction:column;position:relative}
+.dev.you{border-color:var(--brand);box-shadow:0 0 0 3px rgba(91,91,245,.18)}
+.dev .tag{display:none;position:absolute;top:12px;right:12px;font-size:11px;font-weight:700;color:#fff;background:var(--brand);padding:3px 9px;border-radius:999px}
+.dev.you .tag{display:block}
+.dev .ic{font-size:30px;line-height:1;margin-bottom:8px}
+.dev h2{font-size:19px;margin:0 0 6px}
+.dev ol{margin:8px 0 14px;padding-left:20px;color:var(--muted);font-size:14.5px}
+.dev ol li{margin:5px 0}
+.dev .acts{margin-top:auto;display:grid;gap:8px}
+.btn2{display:block;text-align:center;background:var(--brand);color:#fff;text-decoration:none;font:inherit;font-weight:700;padding:11px 14px;border:0;border-radius:11px;cursor:pointer}
+.btn2.ghost{background:transparent;color:var(--brand);border:1px solid var(--line)}
+.btn2[hidden]{display:none}
+.note{font-size:12.5px;color:var(--muted);margin:0}
+.ok{display:none;background:#e7f8ef;color:#0b6b3a;border-radius:12px;padding:10px 14px;margin-top:14px;font-weight:600}
+.ok.on{display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><img src="icon-192.png" alt="Dashboard Ledger logo" width="40" height="40" />Dashboard Ledger</a>
+    <a class="btn" href="/">Open the app</a>
+  </header>
+  <main>
+    <h1>Get Dashboard Ledger on every device</h1>
+    <p>Install it once and open it like any other app. Log in with the same account and your ledger is the same on your PC, your phone and your tablet.</p>
+    <div class="ok" id="ok">You are already using the installed app.</div>
+
+    <div class="grid">
+      <section class="dev" id="card-windows">
+        <span class="tag">Your device</span>
+        <div class="ic" aria-hidden="true">🖥️</div>
+        <h2>Windows PC or Mac</h2>
+        <ol>
+          <li>Open this page in <b>Chrome</b> or <b>Edge</b>.</li>
+          <li>Press <b>Install app</b> below (or the install icon at the end of the address bar).</li>
+          <li>The app opens in its own window and appears in your Start menu.</li>
+        </ol>
+        <div class="acts">
+          <button class="btn2 pwa-btn" hidden type="button">Install app</button>
+          <a class="btn2 ghost" id="dl-windows" href="#" hidden download>Download the Windows installer (.exe)</a>
+        </div>
+      </section>
+
+      <section class="dev" id="card-android">
+        <span class="tag">Your device</span>
+        <div class="ic" aria-hidden="true">🤖</div>
+        <h2>Android</h2>
+        <ol>
+          <li>Open this page in <b>Chrome</b>.</li>
+          <li>Press <b>Install app</b> below, or tap the menu (⋮) and choose <b>Install app</b>.</li>
+          <li>The Dashboard Ledger icon appears on your home screen.</li>
+        </ol>
+        <div class="acts">
+          <button class="btn2 pwa-btn" hidden type="button">Install app</button>
+          <a class="btn2 ghost" id="dl-android" href="#" hidden download>Download the Android app (.apk)</a>
+          <p class="note" id="apk-note" hidden>If Android asks, allow installing from this source. It is safe: the file comes from this website.</p>
+        </div>
+      </section>
+
+      <section class="dev" id="card-ios">
+        <span class="tag">Your device</span>
+        <div class="ic" aria-hidden="true">📱</div>
+        <h2>iPhone and iPad</h2>
+        <ol>
+          <li>Open this page in <b>Safari</b>.</li>
+          <li>Tap the <b>Share</b> button (the square with an arrow).</li>
+          <li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+        </ol>
+        <div class="acts">
+          <p class="note">On iPhone the app is added from Safari. It opens full screen, just like an app from the App Store.</p>
+        </div>
+      </section>
+    </div>
+
+    <section>
+      <h2>Why install?</h2>
+      <ul>
+        <li><b>One tap to open</b> from your desktop, Start menu or home screen.</li>
+        <li><b>Works offline.</b> Keep adding entries without internet. They sync when you are back online.</li>
+        <li><b>Always up to date.</b> You never have to download updates.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p><a href="about.html">About</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="/">Dashboard Ledger</a></p>
+  </footer>
+</div>
+<script>
+(function () {
+  // Direct download links. When you have built the files, put their addresses here
+  // (for example 'downloads/Dashboard-Ledger-Setup.exe' or a GitHub release link).
+  var DOWNLOADS = { windows: '', android: '' };
+
+  var UA = navigator.userAgent;
+  var isIOS = /iPad|iPhone|iPod/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/.test(UA);
+  var isWin = /Windows/.test(UA) || (!isIOS && !isAndroid);
+  var you = isIOS ? 'ios' : isAndroid ? 'android' : isWin ? 'windows' : '';
+  var card = you && document.getElementById('card-' + you);
+  if (card) card.classList.add('you');
+
+  ['windows', 'android'].forEach(function (k) {
+    var a = document.getElementById('dl-' + k);
+    if (DOWNLOADS[k]) { a.href = DOWNLOADS[k]; a.hidden = false; }
+  });
+  if (DOWNLOADS.android) document.getElementById('apk-note').hidden = false;
+
+  var dp = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault(); dp = e;
+    document.querySelectorAll('.pwa-btn').forEach(function (b) { b.hidden = false; });
+  });
+  document.querySelectorAll('.pwa-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      if (!dp) return;
+      dp.prompt();
+      dp.userChoice.then(function () { dp = null; document.querySelectorAll('.pwa-btn').forEach(function (x) { x.hidden = true; }); });
+    });
+  });
+  function installed() { var n = document.getElementById('ok'); n.classList.add('on'); document.querySelectorAll('.pwa-btn').forEach(function (x) { x.hidden = true; }); }
+  window.addEventListener('appinstalled', installed);
+  if (window.matchMedia && matchMedia('(display-mode: standalone)').matches) installed();
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(function () {});
+})();
+</script>
+</body>
+</html>
