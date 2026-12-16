@@ -19,8 +19,9 @@
     "files": ["main.js", "offline.html", "build/icon.png"],
     "win": { "icon": "build/icon.ico", "target": "nsis" },
     "nsis": {
-      "oneClick": true,
+      "oneClick": false,
       "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
     },
